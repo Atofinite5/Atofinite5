@@ -29,7 +29,7 @@
 
 
 
-I build full-stack web applications with a focus on clean architecture and long-term maintainability. My production experience spans **BrandTurn**, **LearnNex (Wipro)**, and **Lenovo LTD** — shipping features used by real users in real environments.
+I build full-stack web applications with a focus on clean architecture and long-term maintainability. My production experience spans **BrandTurn**, and **Lenovo LTD** — shipping features used by real users in real environments.
 
 Currently I am focused on **AI systems**, **cloud-native patterns**, and building products under the **Cosmic Systems** banner. I believe in writing code that reads like well-structured documentation — minimal, intentional, and built to last.
 
