@@ -91,8 +91,6 @@ Currently I am focused on **AI systems**, **cloud-native patterns**, and buildin
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-connect.svg" width="100%" alt="Contact channels"/>
-
 <div align="center">
 
 <a href="https://bhargavdev.in"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-btn-web.svg" width="24%" alt="Website"/></a>
