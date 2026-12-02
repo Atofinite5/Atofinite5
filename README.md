@@ -25,9 +25,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/header-about.svg" width="100%"/>
-
-
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-about.svg" width="100%" alt="ABOUT // OPERATOR"/>
 
 I build full-stack web applications with a focus on clean architecture and long-term maintainability. My production experience spans **BrandTurn**, and **Lenovo LTD** — shipping features used by real users in real environments.
 
@@ -39,139 +37,80 @@ Currently I am focused on **AI systems**, **cloud-native patterns**, and buildin
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-terminal.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-cradle.svg" width="100%" alt="ASCII Newton's cradle"/>
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/newtons-cradle.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-divider.svg" width="100%" alt=""/>
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/galaxy-divider.svg" width="100%"/>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/header-projects.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-projects.svg" width="100%" alt="PROJECTS // SHIP MANIFEST"/>
 
 ### 001V // SORK
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-001v-sork.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-001-sork.svg" width="100%" alt="001V // SORK"/>
 
+<a href="https://github.com/Atofinite5/SORK-Security-Orchestration-Remediation-Keeping-"><code>[ repo ↗ ]</code></a>&ensp;<a href="https://sorkcloud.space"><code>[ live ↗ ]</code></a>&ensp;<a href="https://www.npmjs.com/package/sork-cli"><code>[ npm ↗ ]</code></a>
 
-
-<a href="https://github.com/Atofinite5/SORK-Security-Orchestration-Remediation-Keeping-"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>&ensp;
-<a href="https://sorkcloud.space"><img src="https://img.shields.io/badge/Live_Platform-0a0118?style=flat-square&logo=vercel&logoColor=7c4dff&labelColor=0a0118" alt="Live_Platform"/></a>&ensp;
-<a href="https://www.npmjs.com/package/sork-cli"><img src="https://img.shields.io/badge/npm_sork--cli-0a0118?style=flat-square&logo=npm&logoColor=7c4dff&labelColor=0a0118" alt="npm_sork--cli"/></a>
-
-<br><br>
+<br>
 
 ### 002V // BIGO
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-002v-bigo.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-002-bigo.svg" width="100%" alt="002V // BIGO"/>
 
+<a href="https://github.com/Atofinite5/BigO.space"><code>[ repo ↗ ]</code></a>
 
-
-<a href="https://github.com/Atofinite5/BigO.space"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
-
-<br><br>
+<br>
 
 ### 003V // SKIDORA
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-003v-skidora.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-003-skidora.svg" width="100%" alt="003V // SKIDORA"/>
 
+<a href="https://github.com/Atofinite5/skidora"><code>[ repo ↗ ]</code></a>
 
-
-<a href="https://github.com/Atofinite5/skidora"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
-
-<br><br>
+<br>
 
 ### 004V // ERRORKICKER
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-004v-errorkicker.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-004-errorkicker.svg" width="100%" alt="004V // ERRORKICKER"/>
 
+<a href="https://github.com/Atofinite5/ErrorKicker"><code>[ repo ↗ ]</code></a>
 
-
-<a href="https://github.com/Atofinite5/ErrorKicker"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
-
-<br><br>
+<br>
 
 ### 005V // BOLO BILL
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-005v-bolobill.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-005-bolobill.svg" width="100%" alt="005V // BOLO BILL"/>
 
-
-
-<a href="https://github.com/Atofinite5/Quala"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
+<a href="https://github.com/Atofinite5/Quala"><code>[ repo ↗ ]</code></a>
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/galaxy-divider.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-divider.svg" width="100%" alt=""/>
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/header-stats.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-stats.svg" width="100%" alt="STATS // TELEMETRY"/>
+
+<a href="https://github.com/Atofinite5"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-stats.svg" width="100%" alt="GitHub stats in ASCII"/></a>
 
 <br>
+
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-divider.svg" width="100%" alt=""/>
+
+<br>
+
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-connect.svg" width="100%" alt="CONNECT // TRANSMIT"/>
+
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-connect.svg" width="100%" alt="Contact channels"/>
 
 <div align="center">
 
-<a href="https://github.com/Atofinite5">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Atofinite5&show_icons=true&hide_border=true&bg_color=0a0118&title_color=7c4dff&icon_color=a68aff&text_color=d4c5ff&count_private=true&ring_color=7c4dff" alt="Stats"/>
-</a>&ensp;
-<a href="https://github.com/Atofinite5">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atofinite5&layout=compact&hide_border=true&bg_color=0a0118&title_color=7c4dff&text_color=d4c5ff&langs_count=8" alt="Languages"/>
-</a>
+<a href="https://bhargavdev.in"><code>[ web ↗ ]</code></a>&ensp;<a href="https://linkedin.com/in/bhargav-kalambhe007"><code>[ linkedin ↗ ]</code></a>&ensp;<a href="https://x.com/atofinite"><code>[ x ↗ ]</code></a>&ensp;<a href="mailto:bhargavkalambhe3@gmail.com"><code>[ mail ↗ ]</code></a>
 
 </div>
 
 <br>
 
-<div align="center">
-<a href="https://github.com/Atofinite5">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Atofinite5&hide_border=true&background=0a0118&stroke=2d1b5e&ring=7c4dff&fire=a68aff&currStreakLabel=7c4dff&sideLabels=d4c5ff&dates=8b7cb8&currStreakNum=ffffff&sideNums=ffffff" alt="Streak"/>
-</a>
-</div>
-
-<br>
-
-<div align="center">
-<a href="https://github.com/Atofinite5">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Atofinite5&bg_color=0a0118&color=7c4dff&line=a68aff&point=ffffff&area=true&hide_border=true&area_color=2d1b5e" alt="Activity"/>
-</a>
-</div>
-
-<br>
-
-
-
-<br>
-
-<div align="center">
-
-
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/nebula-collision.svg" width="100%" alt="Nebula Collision"/>
-</div>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/galaxy-divider.svg" width="100%"/>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/header-connect.svg" width="100%"/>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/connect.svg" width="100%"/>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/galaxy-divider.svg" width="100%"/>
-
-<br>
-
-<div align="center">
-
-
-</div>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-divider.svg" width="100%" alt=""/>
