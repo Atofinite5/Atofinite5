@@ -55,37 +55,49 @@ Currently I am focused on **AI systems**, **cloud-native patterns**, and buildin
 
 
 
-<a href="https://github.com/Atofinite5/sork"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="Repo"/></a>
+<a href="https://github.com/Atofinite5/SORK-Security-Orchestration-Remediation-Keeping-"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>&ensp;
+<a href="https://sorkcloud.space"><img src="https://img.shields.io/badge/Live_Platform-0a0118?style=flat-square&logo=vercel&logoColor=7c4dff&labelColor=0a0118" alt="Live_Platform"/></a>&ensp;
+<a href="https://www.npmjs.com/package/sork-cli"><img src="https://img.shields.io/badge/npm_sork--cli-0a0118?style=flat-square&logo=npm&logoColor=7c4dff&labelColor=0a0118" alt="npm_sork--cli"/></a>
 
 <br><br>
 
-### 002V // ARAHANT
+### 002V // BIGO
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-002v-arahant.svg" width="100%"/>
-
-
-
-<a href="https://github.com/Atofinite5/arahant"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="Repo"/></a>
-
-<br><br>
-
-### 003V // BRANDTURN
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-003v-brandturn.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-002v-bigo.svg" width="100%"/>
 
 
 
-<a href="https://brandturn.com"><img src="https://img.shields.io/badge/Live_Platform-0a0118?style=flat-square&logo=vercel&logoColor=7c4dff&labelColor=0a0118" alt="Live"/></a>
+<a href="https://github.com/Atofinite5/BigO.space"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
 
 <br><br>
 
-### 004V // AMV-GEM
+### 003V // SKIDORA
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-004v-amv-gem.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-003v-skidora.svg" width="100%"/>
 
 
 
-<a href="https://github.com/Atofinite5/amv-gem"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="Repo"/></a>
+<a href="https://github.com/Atofinite5/skidora"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
+
+<br><br>
+
+### 004V // ERRORKICKER
+
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-004v-errorkicker.svg" width="100%"/>
+
+
+
+<a href="https://github.com/Atofinite5/ErrorKicker"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
+
+<br><br>
+
+### 005V // BOLO BILL
+
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/project-005v-bolobill.svg" width="100%"/>
+
+
+
+<a href="https://github.com/Atofinite5/Quala"><img src="https://img.shields.io/badge/View_Repository-0a0118?style=flat-square&logo=github&logoColor=7c4dff&labelColor=0a0118" alt="View_Repository"/></a>
 
 <br>
 
