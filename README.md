@@ -71,17 +71,9 @@ Currently I am focused on **AI systems**, **cloud-native patterns**, and buildin
 
 <br>
 
-### 004V // ERRORKICKER
+### 004V // BOLO BILL
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-004-errorkicker.svg" width="100%" alt="004V // ERRORKICKER"/>
-
-<a href="https://github.com/Atofinite5/ErrorKicker"><code>[ repo ↗ ]</code></a>
-
-<br>
-
-### 005V // BOLO BILL
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-005-bolobill.svg" width="100%" alt="005V // BOLO BILL"/>
+<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-project-004-bolobill.svg" width="100%" alt="004V // BOLO BILL"/>
 
 <a href="https://github.com/Atofinite5/Quala"><code>[ repo ↗ ]</code></a>
 
