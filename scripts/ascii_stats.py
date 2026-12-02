@@ -54,7 +54,7 @@ def streaks(cal):
 
 
 def render(cal, langs):
-    W, H = 900, 330; s = 11; cw = s * CW
+    W, H = 900, 350; s = 11; cw = s * CW
     total = sum(n for _, n in cal)
     cur, best = streaks(cal)
     top_day = max(cal, key=lambda c: c[1])
