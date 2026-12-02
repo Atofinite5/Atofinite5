@@ -91,23 +91,14 @@ Currently I am focused on **AI systems**, **cloud-native patterns**, and buildin
 
 <br>
 
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-stats.svg" width="100%" alt="STATS // TELEMETRY"/>
-
-<a href="https://github.com/Atofinite5"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-stats.svg" width="100%" alt="GitHub stats in ASCII"/></a>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-divider.svg" width="100%" alt=""/>
-
-<br>
-
-<img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-header-connect.svg" width="100%" alt="CONNECT // TRANSMIT"/>
-
 <img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-connect.svg" width="100%" alt="Contact channels"/>
 
 <div align="center">
 
-<a href="https://bhargavdev.in"><code>[ web ↗ ]</code></a>&ensp;<a href="https://linkedin.com/in/bhargav-kalambhe007"><code>[ linkedin ↗ ]</code></a>&ensp;<a href="https://x.com/atofinite"><code>[ x ↗ ]</code></a>&ensp;<a href="mailto:bhargavkalambhe3@gmail.com"><code>[ mail ↗ ]</code></a>
+<a href="https://bhargavdev.in"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-btn-web.svg" width="24%" alt="Website"/></a>
+<a href="https://linkedin.com/in/bhargav-kalambhe007"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-btn-linkedin.svg" width="24%" alt="LinkedIn"/></a>
+<a href="https://x.com/atofinite"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-btn-x.svg" width="24%" alt="X / Twitter"/></a>
+<a href="mailto:bhargavkalambhe3@gmail.com"><img src="https://raw.githubusercontent.com/Atofinite5/Atofinite5/main/assets/ascii-btn-mail.svg" width="24%" alt="Email"/></a>
 
 </div>
 
